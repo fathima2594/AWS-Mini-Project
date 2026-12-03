@@ -136,3 +136,27 @@ footer {
     font-weight: bold;
     color: #ff9900;
 }
+
+.service p {
+    color: #263445;
+    font-size: 17px;
+    line-height: 1.6;
+    margin-top: 15px;
+}
+
+.service {
+    background: #ffffff;
+    color: #263445;
+    min-height: 180px;
+    height: auto;
+    padding: 25px;
+}
+
+.service h3 {
+    color: #f39c12;
+}
+
+section {
+    height: auto;
+    min-height: auto;
+}
