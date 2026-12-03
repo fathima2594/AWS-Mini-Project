@@ -160,3 +160,16 @@ section {
     height: auto;
     min-height: auto;
 }
+ .service p,
+.architecture-box p,
+section p {
+    color: #263445 !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    font-size: 17px;
+}
+
+.service {
+    min-height: 180px;
+    height: auto;
+}
