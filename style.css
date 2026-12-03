@@ -1,19 +1,91 @@
-body {
-    font-family: Arial, sans-serif;
-    background-color: #eaf2f8;
-    text-align: center;
-    margin-top: 100px;
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-h1 {
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f7fb;
+    color: #263445;
+    line-height: 1.6;
+}
+
+header {
+    background: #232f3e;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+nav {
+    background: #ff9900;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: #232f3e;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+.hero {
+    background: #dceeff;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.btn {
+    display: inline-block;
+    background: #ff9900;
+    color: #232f3e;
+    padding: 12px 25px;
+    margin-top: 20px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+section {
+    padding: 45px 20px;
+    text-align: center;
+}
+
+section h2 {
+    margin-bottom: 20px;
     color: #232f3e;
 }
 
-h2 {
-    color: #ff9900;
+.container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
 }
 
-p {
-    font-size: 18px;
-    color: #333;
+.service {
+    background: white;
+    padding: 25px;
+    width: 280px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px #00000015;
+}
+
+.service h3 {
+    color: #ff9900;
+    margin-bottom: 10px;
+}
+
+footer {
+    background: #232f3e;
+    color: white;
+    text-align: center;
+    padding: 25px;
 }
